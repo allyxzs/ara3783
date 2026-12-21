@@ -1,0 +1,33 @@
+{
+ "n": 3783,
+ "name": "Recurring Events Rhythm & Rest Estimator",
+ "function": "estimates rhythm over recurring events: active and rest totals, active share of the day and an effort score from your own hours",
+ "palette": "#4ade80",
+ "layout": "orbit",
+ "port": 37830,
+ "defaults": [
+  7.0,
+  90.0,
+  8.0,
+  5.0
+ ],
+ "result": [
+  630.0,
+  720.0,
+  29.17,
+  125.0
+ ],
+ "inputs": [
+  "Active hours per day",
+  "Days",
+  "Rest hours per day",
+  "Intensity (1-10)"
+ ],
+ "outputs": [
+  "Active hours total",
+  "Rest hours total",
+  "Active share of day (%)",
+  "Effort score"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M28 44 A36 36 0 0 1 88 30 M92 76 A36 36 0 0 1 32 90\" fill=\"none\" stroke=\"#4ade80\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M88 14 V32 H70 M32 106 V88 H50\" fill=\"none\" stroke=\"#4ade80\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+}
